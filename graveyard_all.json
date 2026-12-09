@@ -360,6 +360,21 @@
     "source": "killedbygoogle.com"
   },
   {
+    "company": "Google",
+    "name": "Android Instant Apps",
+    "type": "service",
+    "date_open": "2017-01-23",
+    "date_close": "2025-12-01",
+    "year_open": 2017,
+    "year_close": 2025,
+    "date_precision": "day",
+    "lifespan_years": 8.9,
+    "status": "dead",
+    "description": "Android Instant Apps was a feature that let users run parts of Android apps from a link without installing them.",
+    "link": "https://arstechnica.com/gadgets/2025/06/another-one-for-the-graveyard-google-to-kill-instant-apps-in-december/",
+    "source": "killedbygoogle.com"
+  },
+  {
     "company": "Microsoft",
     "name": "Skype for Business",
     "type": "service",
@@ -8786,7 +8801,7 @@
     "lifespan_years": 4.7,
     "status": "dead",
     "description": "Google Public Service Search provided governmental, non-profit and academic organizational search results without ads.",
-    "link": "https://webmasters.googleblog.com/2006/09/for-those-wondering-about-public.html",
+    "link": "https://web.archive.org/web/20160910231642/https://webmasters.googleblog.com/2006/09/for-those-wondering-about-public.html",
     "source": "killedbygoogle.com"
   },
   {
