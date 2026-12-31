@@ -69,7 +69,7 @@
     "year_close": 2026,
     "date_precision": "day",
     "lifespan_years": 1.6,
-    "status": "scheduled",
+    "status": "dead",
     "description": "Google Jules was an asynchronous, cloud-based AI coding agent that worked on tasks in GitHub repositories and opened pull requests.",
     "link": "https://web.archive.org/web/20261029192234/https://jules.google/docs/changelog/2026-10-29/",
     "source": "killedbygoogle.com"
@@ -84,7 +84,7 @@
     "year_close": 2026,
     "date_precision": "day",
     "lifespan_years": 10.7,
-    "status": "scheduled",
+    "status": "dead",
     "description": "Office Online Server was an on-premise version of browser-based Office applications hosted on companies proprietary clouds rather than Microsoft's.",
     "link": "https://en.wikipedia.org/wiki/Microsoft_Office#Office_for_the_web",
     "source": "killedbymicrosoft.info"
